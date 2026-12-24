@@ -10,6 +10,10 @@
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/varad1969/varad1969/main/avatar.png" width="220" alt="Varad Naik 3D Avatar"/>
+
+<br/>
+
 ### Java Full Stack Developer | Backend Engineering | AI & Fintech
 
 📍 Sangli, Maharashtra, India
