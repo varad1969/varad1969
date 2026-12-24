@@ -4,8 +4,6 @@
 
 <div align="center">
 
-<!-- ANIMATED TYPING BANNER -->
-
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=60&lines=Hi%2C+I'm+Varad+Naik+%F0%9F%91%8B;Java+Full+Stack+Developer;Spring+Boot+%E2%80%A2+React+%E2%80%A2+REST+APIs;Building+fintech+and+AI+backends" alt="Typing SVG" />
 </a>
@@ -14,7 +12,7 @@
 
 ### Java Full Stack Developer | Backend Engineering | AI & Fintech
 
-📍 Pune, Maharashtra, India
+📍 Sangli, Maharashtra, India
 
 🎓 Final-Year B.Tech Computer Science & Engineering Student
 
@@ -44,7 +42,7 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Varad Sunil Naik**, a passionate Java Full Stack Developer and Computer Science student who loves building scalable applications and solving real-world problems through technology.
+Hi! I'm **Varad Sunil Naik**, a Java Full Stack Developer and Computer Science student who loves building scalable applications and solving real-world problems through technology.
 
 I enjoy working on backend systems, designing REST APIs, exploring AI-powered applications, and developing modern web experiences.
 
@@ -85,8 +83,8 @@ I enjoy working on backend systems, designing REST APIs, exploring AI-powered ap
 |:---|:---|:---|
 | 💳 **[UPI-MeshPay](https://github.com/varad1969/UPI-MeshPay)** | Offline-first UPI payment backend focused on reliable payment processing. | Java, Spring Boot |
 | 🤖 **[DevPilot AI](https://github.com/varad1969/DevPilot-AI)** | RAG-powered AI assistant for understanding and querying GitHub repositories. | AI, RAG, pgvector |
-| 🛡️ **[ThreatGuard](https://github.com/varad1969/ThreatGuard)** | SOC incident management platform for tracking and managing security incidents. | Spring Boot, Redis, PostgreSQL, React |
-| 📋 **[TaskFlow](https://github.com/varad1969/TaskFlow)** | Multi-user task management application with collaborative task workflows. | React, Node.js, MongoDB |
+| 🛡️ **[ThreatGuard](https://github.com/varad1969/ai-cyber-soc)** | SOC incident management platform for tracking and managing security incidents. | Spring Boot, Redis, PostgreSQL, React |
+| 📋 **[TaskFlow](https://github.com/varad1969/Taskflow-todo-app)** | Multi-user task management application with backend-enforced per-user privacy. | React, Node.js, MongoDB |
 
 ---
 
@@ -108,21 +106,9 @@ I enjoy working on backend systems, designing REST APIs, exploring AI-powered ap
 
 ## 🏆 3D Contribution Graph
 
-<!--
-GitHub Action required:
-.github/workflows/profile-3d.yml
-
-Generated file:
-profile-3d-contrib/profile-night-rainbow.svg
--->
-
 <div align="center">
 
-<img
-src="https://raw.githubusercontent.com/varad1969/varad1969/main/profile-3d-contrib/profile-night-rainbow.svg"
-width="100%"
-alt="3D GitHub Contribution Graph"
-/>
+<img src="https://raw.githubusercontent.com/varad1969/varad1969/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Graph"/>
 
 </div>
 
@@ -130,34 +116,12 @@ alt="3D GitHub Contribution Graph"
 
 ## 🐍 Contribution Snake Animation
 
-<!--
-GitHub Action required:
-.github/workflows/snake.yml
-
-Generated files:
-dist/github-snake.svg
-dist/github-snake-dark.svg
--->
-
 <div align="center">
 
 <picture>
-<source
-media="(prefers-color-scheme: dark)"
-srcset="https://raw.githubusercontent.com/varad1969/varad1969/main/dist/github-snake-dark.svg"
-/>
-
-<source
-media="(prefers-color-scheme: light)"
-srcset="https://raw.githubusercontent.com/varad1969/varad1969/main/dist/github-snake.svg"
-/>
-
-<img
-src="https://raw.githubusercontent.com/varad1969/varad1969/main/dist/github-snake.svg"
-width="100%"
-alt="GitHub Contribution Snake Animation"
-/>
-
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/varad1969/varad1969/output/github-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/varad1969/varad1969/output/github-snake.svg"/>
+<img src="https://raw.githubusercontent.com/varad1969/varad1969/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
 </picture>
 
 </div>
