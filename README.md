@@ -114,20 +114,6 @@ I enjoy working on backend systems, designing REST APIs, exploring AI-powered ap
 
 ---
 
-## 🐍 Contribution Snake Animation
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/varad1969/varad1969/output/github-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/varad1969/varad1969/output/github-snake.svg"/>
-<img src="https://raw.githubusercontent.com/varad1969/varad1969/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
-</picture>
-
-</div>
-
----
-
 ## 💡 What I'm Currently Exploring
 
 - ⚡ Advanced Java and Spring Boot development.
