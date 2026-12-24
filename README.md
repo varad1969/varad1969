@@ -32,9 +32,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=varad1969&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Open%20To-Internships-22C55E?style=for-the-badge&logo=handshake&logoColor=white"/>
+<img src="https://img.shields.io/badge/Open%20To-Jobs%20%26%20Internships-22C55E?style=for-the-badge"/>
 
 </div>
 
@@ -145,7 +143,7 @@ I enjoy working on backend systems, designing REST APIs, exploring AI-powered ap
 
 📩 **Email:** varadsunilnaik@gmail.com
 
-💼 **Open to:** Software Development Internships & Opportunities
+💼 **Open to:** Software Development Jobs & Internships
 
 </div>
 
